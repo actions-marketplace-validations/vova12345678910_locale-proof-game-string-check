@@ -1,11 +1,16 @@
 # Locale Proof Game String Check
 
+<!-- studio-checkout -->
+[![Buy Studio Edition ($39) — Instant Download](https://img.shields.io/badge/Buy%20Studio%20Edition%20%C2%B7%20%2439-Instant%20Download-086149?style=for-the-badge)](https://app.lava.top/products/07777724-8cd8-4059-9c74-f0b96ce79dcd)
+
+**Locale Proof Studio** · Before the next build, scan a folder for missing keys and broken placeholders. Export JUnit for CI. [Try the free browser checker](https://locale-proof-game-localization.peakedart9.chatgpt.site/)
+<!-- /studio-checkout -->
+
 [![License: MIT](https://img.shields.io/badge/license-MIT-12654c.svg)](https://github.com/vova12345678910/locale-proof-game-string-check/blob/main/LICENSE)
 Free checker and CLI under MIT. Paid downloads are licensed separately.
 
 Catch missing game strings before a build. The free Action compares two JSON catalogs for changed placeholders, missing keys and empty translations.
 
-**[Try the browser demo](https://locale-proof-game-localization.peakedart9.chatgpt.site/) · [Buy Locale Proof Studio for $39 once](https://app.lava.top/products/07777724-8cd8-4059-9c74-f0b96ce79dcd)**
 
 **Paid edition** — Check a folder of locales in one run and export JSON and JUnit findings for CI.
 
