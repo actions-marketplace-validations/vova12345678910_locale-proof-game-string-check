@@ -1,7 +1,7 @@
 # Locale Proof Game String Check
 
 <!-- studio-checkout -->
-[![Buy Studio Edition ($39) — Instant Download](https://img.shields.io/badge/Buy%20Studio%20Edition%20%C2%B7%20%2439-Instant%20Download-086149?style=for-the-badge)](https://app.lava.top/products/07777724-8cd8-4059-9c74-f0b96ce79dcd)
+[![$19 Instant Unlock · Studio Edition](https://img.shields.io/badge/Studio%20Edition-%2419%20Instant%20Unlock-086149?style=for-the-badge)](https://app.lava.top/products/07777724-8cd8-4059-9c74-f0b96ce79dcd)
 
 **Locale Proof Studio** · Before the next build, scan a folder for missing keys and broken placeholders. Export JUnit for CI. [Try the free browser checker](https://locale-proof-game-localization.peakedart9.chatgpt.site/)
 <!-- /studio-checkout -->
@@ -85,4 +85,4 @@ Review the [sample JSON findings](https://locale-proof-game-localization.peakeda
 
 **Included sample guarantee.** With Node.js 18 or later, the Studio batch runner reports a placeholder mismatch at `/hud/score` and an empty label at `/hud/pause` in the included French fixture. It exits 1 and writes JSON and JUnit reports.
 
-[Locale Proof Studio](https://app.lava.top/products/07777724-8cd8-4059-9c74-f0b96ce79dcd) includes offline browser checks, a batch runner and JSON and JUnit reports for one studio. The perpetual internal-use team license costs $39.
+[Locale Proof Studio · $19 Instant Unlock](https://app.lava.top/products/07777724-8cd8-4059-9c74-f0b96ce79dcd) includes offline browser checks, a batch runner and JSON and JUnit reports for one studio. The perpetual internal-use team license costs $19.
