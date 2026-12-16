@@ -56,5 +56,5 @@ Exit 0 means the check passed. Exit 1 flags a finding. Exit 2 indicates an input
 Run a whole locale folder and export JSON and JUnit reports for your team’s CI jobs. [View a sample report](https://locale-proof-game-localization.peakedart9.chatgpt.site/sample-junit.xml).
 
 <!-- studio-checkout -->
-[**Locale Proof Studio · $19 one-time download**](https://app.lava.top/products/07777724-8cd8-4059-9c74-f0b96ce79dcd)
+[**Locale Proof Studio · $19 one-time download · USDT BEP20**](https://developer-qa-checkout-counts.peakedart9.chatgpt.site/buy/locale-proof)
 <!-- /studio-checkout -->
