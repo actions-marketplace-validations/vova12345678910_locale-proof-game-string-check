@@ -18,12 +18,26 @@ function tokens(text) {
   const sequential = formats.filter(s => !/^%\d+\$/.test(s));
   return JSON.stringify([braces.sort(), positional, sequential]);
 }
+function compareContainers(source, target, issues, path = "") {
+  if (!source || !target || typeof source !== "object" || typeof target !== "object") return;
+  if (Array.isArray(source) !== Array.isArray(target)) {
+    issues.push({key:path, rule:"container", detail:"Keep arrays and objects distinct."});
+    return;
+  }
+  for (const key of Object.keys(source)) {
+    if (Object.prototype.hasOwnProperty.call(target, key)) {
+      compareContainers(source[key], target[key], issues,
+        path + "/" + key.replaceAll("~", "~0").replaceAll("/", "~1"));
+    }
+  }
+}
 function audit(source, target) {
   for (const obj of [source,target]) {
     if (obj === null || typeof obj !== "object" || Array.isArray(obj))
       throw Error("The locale root must be a JSON object.");
   }
   const base = flatten(source), locale = flatten(target), issues = [];
+  compareContainers(source, target, issues);
   for (const [key, original] of base) {
     if (!locale.has(key)) { issues.push({key, rule:"missing", detail:"Add this source key."}); continue; }
     const translated = locale.get(key);
@@ -32,7 +46,7 @@ function audit(source, target) {
     else if (typeof original === "string") {
       if (original.trim() && !translated.trim()) issues.push({key,rule:"empty",detail:"Supply a translation."});
       if (tokens(original) !== tokens(translated))
-        issues.push({key,rule:"placeholder",detail:"Compare the names, types and repetitions of format tokens."});
+        issues.push({key,rule:"placeholder",detail:"Expected " + tokens(original) + ", found " + tokens(translated)});
     }
   }
   for (const key of locale.keys()) if (!base.has(key))

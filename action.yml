@@ -1,5 +1,5 @@
 name: Locale Proof Game String Check
-description: "Detect missing game translation keys and damaged format placeholders in two JSON locales."
+description: "Check JSON translation keys, placeholders and array versus object changes."
 author: Locale Proof
 branding:
   icon: check-circle

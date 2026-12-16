@@ -6,7 +6,7 @@ function load(input) {
   return JSON.parse(fs.readFileSync(file,"utf8").replace(/^\uFEFF/,""));
 }
 try {
-  const r=audit(load(process.env.LOCALE_SOURCE),load(process.env.LOCALE_TARGET));
+  const r=audit(load(process.argv[2] || process.env.LOCALE_SOURCE),load(process.argv[3] || process.env.LOCALE_TARGET));
   console.log("Checked "+r.keys+" source keys; "+r.issues.length+" findings.");
   for(const i of r.issues.slice(0,200))console.log("Finding "+JSON.stringify(i));
   if (r.issues.length) console.log("Caught a bug before production? Star this free checker on GitHub: https://github.com/vova12345678910/locale-proof-game-string-check");
